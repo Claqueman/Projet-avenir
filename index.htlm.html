@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Projet Orientation – Ingénieur Chimiste</title>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+<script src="https://kit.fontawesome.com/a2e3d7f8f3.js" crossorigin="anonymous"></script>
+<style>
+/* ==== GÉNÉRAL ==== */
+body {
+    font-family: 'Roboto', sans-serif;
+    margin: 0;
+    padding: 0;
+    line-height: 1.7;
+    background: #e0f7fa;
+    color: #222;
+}
+
+/* ==== HEADER ==== */
+header {
+    background: linear-gradient(135deg, #0288d1, #26c6da);
+    color: white;
+    padding: 50px 20px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+}
+header::after {
+    content: '';
+    position: absolute;
+    width: 200%;
+    height: 200%;
+    background: radial-gradient(circle, rgba(255,255,255,0.15) 0%, transparent 70%);
+    top: -50%;
+    left: -50%;
+    animation: pulse 6s infinite linear;
+}
+@keyframes pulse {
+    0% { transform: rotate(0deg) translate(0,0); }
+    100% { transform: rotate(360deg) translate(0,0); }
+}
+header h1 { margin: 0; font-size: 2.8em; }
+header p { font-size: 1.2em; }
+
+/* ==== SECTION ==== */
+section {
+    max-width: 1100px;
+    margin: 30px auto;
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+    position: relative;
+    border-left: 8px solid #0288d1;
+}
+section h2 { color: #01579b; border-bottom: 3px solid #0288d1; padding-bottom: 6px; }
+
+/* ==== LISTES ==== */
+ul { margin-left: 25px; }
+li::before {
+    content: "\f0c8"; font-family: "Font Awesome 5 Free"; font-weight: 900;
+    margin-right: 8px; color: #0288d1;
+}
+
+/* ==== SPÉCIALITÉS ==== */
+.specialites {
+    background: linear-gradient(120deg, #4dd0e1, #26c6da);
+    padding: 15px;
+    border-radius: 10px;
+    margin: 15px 0;
+}
+.specialites li { font-weight: bold; color: #01579b; }
+
+/* ==== GUIDE PUBLICATION ==== */
+.guide {
+    background: #b3e5fc;
+    border-left: 5px solid #0288d1;
+    padding: 15px;
+    margin: 20px 0;
+    border-radius: 10px;
+}
+.guide h3 { margin-top: 0; color: #01579b; }
+
+/* ==== FOOTER ==== */
+footer { text-align: center; padding: 20px; background-color: #b2ebf2; margin-top: 50px; }
+
+/* ==== EFFETS SCIENTIFIQUES ==== */
+section::before {
+    content: "\f0c3"; font-family: "Font Awesome 5 Free"; font-weight: 900;
+    font-size: 50px; position: absolute; top: -20px; left: -20px; color: rgba(2,136,209,0.15);
+}
+section:hover { transform: scale(1.02); transition: all 0.3s ease-in-out; }
+
+/* ==== RESPONSIVE MOBILE ==== */
+@media (max-width: 768px) {
+    header h1 { font-size: 2.2em; }
+    header p { font-size: 1em; }
+    section { padding: 20px; margin: 20px auto; }
+    .specialites { padding: 12px; font-size: 0.95em; }
+    .guide { padding: 12px; font-size: 0.95em; }
+}
+</style>
+</head>
+<body>
+
+<header>
+<h1>Projet d’Orientation – Parcours Avenir</h1>
+<p>Futur métier envisagé : <strong>Ingénieur Chimiste</strong></p>
+</header>
+
+<section>
+<h2>Partie 1 – Le projet professionnel</h2>
+<p>
+Mon projet professionnel est de devenir <strong>ingénieur chimiste</strong>.
+Ce métier fait partie du secteur scientifique, industriel et technologique.
+Il peut s’exercer dans l’industrie chimique, pharmaceutique, agroalimentaire,
+énergie, matériaux, cosmétique ou environnement.
+</p>
+<p>
+Le métier consiste à concevoir, analyser, améliorer et contrôler des procédés chimiques.
+Il peut travailler en laboratoire, en usine, en centre de recherche ou dans des bureaux d’études.
+Son rôle est important car il contribue à l’innovation, à la sécurité et au respect de l’environnement.
+</p>
+<p>
+Ce métier m’attire particulièrement car j’ai un fort intérêt pour les sciences,
+notamment la <strong>physique-chimie</strong>. J’aime comprendre les réactions chimiques et chercher des solutions concrètes.
+</p>
+<p>
+Les qualités attendues sont la rigueur, la curiosité scientifique, l’esprit logique,
+la patience et le sens de l’organisation. Savoir travailler en équipe et respecter des règles de sécurité est essentiel.
+</p>
+<p>
+Même si je n’ai pas encore réalisé de stage, rencontrer des professionnels serait très utile pour confirmer mon choix.
+</p>
+</section>
+
+<section>
+<h2>Partie 2 – Les études pour devenir ingénieur chimiste</h2>
+<p>Il existe plusieurs parcours possibles après le bac :</p>
+<ul>
+<li><strong>CPGE scientifiques</strong> (PCSI, MPSI, PTSI), puis école d’ingénieurs chimie.</li>
+<li><strong>Écoles d’ingénieurs post-bac</strong> spécialisées en chimie.</li>
+<li><strong>Université</strong> : licence en chimie ou sciences pour l’ingénieur, puis master ou école d’ingénieurs.</li>
+<li><strong>BUT ou BTS en chimie</strong> suivi d’une école d’ingénieurs.</li>
+</ul>
+<p>Ces filières demandent motivation, travail régulier et solides capacités scientifiques.</p>
+<p>Compétences attendues : analyse, méthode, autonomie, résolution de problèmes.</p>
+<p>Les écoles/universités sont situées à Paris, Lyon, Toulouse, Lille, Strasbourg, Marseille ou Bordeaux.</p>
+<p>Les études impliquent logement étudiant, transports, matériel scientifique et coûts. Des aides financières existent.</p>
+</section>
+
+<section>
+<h2>Partie 3 – L’an prochain : choix du bac et spécialités</h2>
+<p>L’an prochain, je souhaite un <strong>baccalauréat général</strong>, adapté aux études scientifiques longues.</p>
+<p>Ce choix est personnel, basé sur mon intérêt pour les sciences et mes résultats scolaires.</p>
+<p>Résultats en seconde : <strong>Physique-Chimie : 15+</strong>, <strong>Math : 11</strong>.
+Je suis motivé pour progresser en mathématiques, essentielles pour mon projet.</p>
+<p>Les spécialités que je vais choisir :</p>
+<ul class="specialites">
+<li>Physique-Chimie</li>
+<li>Mathématiques</li>
+<li>Cinéma – Audiovisuel</li>
+</ul>
+<p>Cinéma-Audiovisuel permet de développer ma créativité et ma communication, utile pour présenter des projets scientifiques et travailler en équipe.</p>
+<p>Ces spécialités sont cohérentes avec mon projet professionnel et me permettent un parcours équilibré entre sciences et culture.</p>
+</section>
+
+<footer>
+<p>Projet Orientation AP Seconde – Parcours Avenir | Page publique</p>
+</footer>
+
+</body>
+</html>
